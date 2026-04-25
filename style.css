@@ -1,0 +1,32 @@
+/* Element Selector */
+p {
+    color: #333;
+    font-size: 16px;
+}
+#mainHeading {
+    color: darkblue;
+    text-align: center;
+    background-color: lightgray;
+}
+.sectionTitle {
+    color: darkgreen;
+}
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
+img {
+    border: 3px solid black;
+    display: block;
+    margin: 10px auto;
+}
+a {
+    color: blue;
+    text-decoration: none;
+}
+a:hover {
+    color: red;
+}
